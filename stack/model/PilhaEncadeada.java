@@ -48,3 +48,4 @@ public class PilhaEncadeada<T> implements IPilha<T>{
     lista.exibirLista();
   }
 }
+
