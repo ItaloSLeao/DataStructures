@@ -5,3 +5,4 @@ public class ContainerCheioException extends Exception { //Afiliacao da excecao 
       super("Seu Container de Dados esta cheio"); //Chamada do construtor de Exception com parametro da mensagem de ContainerCheioException
     }
   }
+
