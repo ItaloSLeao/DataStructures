@@ -138,3 +138,4 @@ public class ListaEncadeada <T>{
  * Com o uso do tail não precisa percorrer a lista toda, isso facilita por exemplo pra poder inserir novos elementos no final, ajudando no armazenamento de dados
  * e reduzindo a complexidade do algoritmo.
  */
+
