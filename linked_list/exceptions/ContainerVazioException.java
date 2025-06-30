@@ -5,3 +5,4 @@ public class ContainerVazioException extends Exception { //Afiliacao da excecao 
     super("Seu Container de Dados esta vazio"); //Chamada do construtor de Exception com parametro da mensagem de ContainerVazioException
   }
 }
+
