@@ -25,3 +25,4 @@ public class Teste {
         listaEncadeadaSimples.exibirLista(); //a lista ta vazia
     }
 }
+
